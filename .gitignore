@@ -1,0 +1,26 @@
+# Keil build output and historical backups
+/Device/Output/
+/Device/Projects/MDK/Objects/
+/Device/Projects/MDK/Listings/
+/Device/Projects/MDK/build*.log
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+
+# Qt build directories and machine-specific settings
+/Host/SmartWardrobe/build/
+/Host/SmartWardrobe/build-*/
+/Host/build-*/
+*.pro.user
+*.pro.user.*
+*.qbs.user
+
+# Temporary files
+*.bak
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Host/SmartWardrobe/dist is intentionally tracked as the initial release package.
